@@ -1,5 +1,9 @@
 # Работа с матрицей
 
+[![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff)](#)
+[![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)](#)
+[![Windows](https://custom-icon-badges.demolab.com/badge/Windows-0078D6?logo=windows11&logoColor=white)](#)
+
 Консольная программа для создания и обработки матриц с помощью NumPy.
 
 ## Установка и запуск
